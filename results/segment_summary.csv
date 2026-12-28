@@ -1,0 +1,5 @@
+Segment,Customers,Recency,Frequency,Monetary,Revenue,Customer_%,Revenue_%
+Inactive,1617,177.0,1.0,298.4,562469.241,37.3,6.3
+"Regular, cooling off",1173,55.0,4.0,1341.65,2117050.023,27.0,23.8
+"Recent, low spend",839,17.0,2.0,466.7,455624.56,19.3,5.1
+Champions,709,8.0,10.0,3722.82,5752065.07,16.3,64.7
